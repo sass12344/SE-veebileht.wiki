@@ -2,4 +2,6 @@
 
 ___tähtis info___
 
-[Taime sissekande formaat](Taime sissekande formaat)
+[[formaat|Taime sissekande formaat]]
+
+
