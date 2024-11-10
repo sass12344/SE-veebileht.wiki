@@ -1,3 +1,2 @@
-Iga taime leht võiks olla niimoodi vormistatud:
-- nimi
-- jne
+Eeskujuks näiteks võtta `kristik.html`.
+Info saab suures osas kätte `bio.edu.ee`-st.
