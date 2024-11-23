@@ -1,7 +1,15 @@
 # Kambja valla taimed
-Rühm __Aasa 9 Võru-Viru Koosolek__
+Rühm: __Aasa 9 Võru-Viru Koosolek__ (a9VVK)  
+Rühmaliikmed: Sander Sarapuu, Greete Siemann
 
-Rühmas töötamise kokkulepped:
+Meie veebileht tutvustab Kambja vallas leiduvad kõige tavalisemaid taimeliike. Veebilehe eesmärk on anda valitud taimeliikide kohta põhilist informatsiooni.
+
+## Tööjaotus
+Rühma siseselt oleme tööjaotuse jaganud selliselt:  
+Sander tegeleb taime piltide, JavaScripti ja html'iga.  
+Greete vormistab veebilehe wiki, otsib informatsiooni taimede kohta ning tegeleb css'iga.
+
+## Rühmas töötamise kokkulepped
 - Peame tähtaegadest kinni
 - Kui teine inimene räägib siis kuulab
 - Aitame vajadusel teineteist
