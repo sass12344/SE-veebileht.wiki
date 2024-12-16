@@ -15,5 +15,5 @@ Greete vormistab veebilehe wiki, otsib informatsiooni taimede kohta ning tegeleb
 - Aitame vajadusel teineteist
 - Hoiame rühma tuju üleval
 - Tunnustame teise tööd ja pakutud ideid
-- Oleme avatud tagasisidele ja parandus ettepanekutele
+- Oleme avatud tagasisidele ja parandusettepanekutele
 - Oleme tõhusad ja püsime teema juures
